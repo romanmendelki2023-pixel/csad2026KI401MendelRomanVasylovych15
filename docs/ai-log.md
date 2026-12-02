@@ -150,3 +150,15 @@
     6. Таблиця відповідності файлів ролям: agent -> .github/agents/, skills -> .github/skills/, commands -> .GitHub/prompts/.
     7. Примітка, що використано формат VS Code Copilot (custom agents, prompt files, agent skills).
     ```
+
+14. ```text
+    Виконай інструкції з файлу .github/prompts/init.prompt.md. Усі файли проєкту вже існують, тому нічого не перезаписуй і не дублюй (ідемпотентність). Не створюй і не змінюй .github/copilot-instructions.md.
+    ```
+
+15. ```text
+    /check
+    ```
+
+16. ```text
+    Важливо: у файлі docs/ai-log.md уже є 13 запитів із попереднього чату. Збережи їх без змін на початку списку, а далі додай усі запити з цього чату, продовживши нумерацію.
+    ```

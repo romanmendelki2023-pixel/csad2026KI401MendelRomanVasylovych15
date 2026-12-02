@@ -7,6 +7,14 @@ description: Застосовуй для створення та перевір�
 
 Створи мінімальний GitHub Actions workflow, що запускає наявні локальні CI-скрипти для кожної цільової ОС і зберігає зібраний каталог як artifact.
 
+## Вхід
+
+- `ci.sh` і `ci.bat` — наявні локальні CI-скрипти в корені репозиторію; перевір їхню наявність перед створенням workflow.
+- Гілки для `push` і `pull_request`: `develop` та `master`.
+- Цільові runners: `ubuntu-latest`, `windows-latest` і `macos-latest`.
+- Версія Node.js: `20`.
+- Локальні CI-скрипти збирають каталог `dist/`, який workflow має завантажити як artifact.
+
 ## Вихід
 
 Створи `.github/workflows/ci.yml` з такими вимогами:
