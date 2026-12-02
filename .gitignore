@@ -1,0 +1,10 @@
+build/
+dist/
+out/
+.vs/
+node_modules/
+coverage/
+npm-debug.log*
+.env
+*.pem
+*.key
